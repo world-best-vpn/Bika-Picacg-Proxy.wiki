@@ -18,7 +18,7 @@
 您只需按照以下步骤配置代理，即可轻松访问哔咔漫画：
 
 ### 1. 获取 ViewTurbo 代理信息
-首先，您需要注册并获取 **ViewTurbo** 代理的地址与端口。点击访问 [ViewTurbo官网](https://viewturbo.github.io/web) 了解更多信息。
+首先，您需要注册并获取 **ViewTurbo** 代理的地址与端口。点击访问 [ViewTurbo官网](https://viewturbo.net) 了解更多信息。
 
 ### 2. 配置代理
 在您的浏览器或应用中，设置 **ViewTurbo** 代理地址。例如：
